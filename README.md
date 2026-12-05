@@ -1,8 +1,10 @@
 # [Samuel Lawrentz](https://samuellawrentz.com)
-![visitors](https://visitor-badge.glitch.me/badge?page_id=samuellawrentz.samuellawrentz&left_color=green&right_color=red)
+![Profile views](https://komarev.com/ghpvc/?username=samuellawrentz&color=ff6188&style=flat-square)
 
-<img align="left"  width="47%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samuellawrentz&theme=radical&layout=compact" />
-<img align="left" width="47%" src="https://github-readme-stats.vercel.app/api?username=samuellawrentz&hide=contribs,stars&theme=radical&show_icons=true"/> 
+<p>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=samuellawrentz&hide=contribs,stars&theme=radical&show_icons=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samuellawrentz&theme=radical&layout=compact" />
+</p>
 
 
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
@@ -12,28 +14,46 @@
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-
-#####
-#####
+![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
 
 # About me
 
-- 👋 Hi, I’m @samuellawerentz
-- 🔧 UI Engineer who is in love with JS, TS and CSS 🔧🔧
-- 💻 Frontend Engineer at Plivo
-- 🥇 Do check out [my portfolio](https://samuellawrentz.com)
-- 📄 I wrtie about JS, TS, React, CSS and other awesome web related stuffs
-- 💞️ I’m looking to collaborate on lotta projects
-- 📫 Reach me at @samuellawrentz or google my name - samuellawrentz
+**Engineering Manager, Plivo CX · 9+ years shipping**
 
-A smart working, self-motivated, well-trained developer with approximately 5 years of front-end development experience. Skilled in ReactJS, Redux, Saga, VueJS, React Query, Typescript, JQuery, CSS, SCSS, HTML5, Web3, Storybook, and many more. I have created 10+ Javascript plugins, 2 component libraries, an API, and a personal website. Love to follow Agile methodologies like Scrum and Kanban. Interested in designing elegant UI's having simple UX. I love to code and create the web. 
+> A lean team that ships like a big one.
 
-Worked on various web projects. Projects which had animations and a smooth user interface. I was able to deliver and achieve the designs and the technical and functional requirements that were handed to me on time. I would like to lead a team that uses cutting-edge front-end technologies.
+I lead the Plivo CX team, where we ship **voice AI: speech-to-text, text-to-speech and speech-to-speech (S2S)**. I own the infra with DevOps, clear whatever is blocking the team, and build the tools that let our agents ship faster. Every sprint should beat the last one.
 
-❤️❤️❤️
+**What I run**
+- 👥 **team/cx**: a lean team. My job is to remove whatever slows it down, fast.
+- 🎙️ **voice-ai**: new architectures for TTS, STT and S2S models on Plivo CX.
+- 🏗️ **infra**: I own the infra piece and pair with DevOps on it.
+- 🤖 **agent-tooling**: skills, hooks and CLIs that make coding agents ship faster.
+- 🚰 **bottlenecks**: find the queue, delete the queue. Then find the next one.
 
+**Things I've built**
+- [kron](https://krontab.xyz/): cron that tells you what happened (output capture, run history, failures)
+- [hmx](https://samuellawrentz.com/blog/hmx-terminal-mind-maps/): terminal mind maps in plain text, a Go port of h-m-m
+- [taskwarrior-tui fork](https://samuellawrentz.com/blog/taskwarrior-tui-fork-linear-style/): forked until it felt like Linear
+- [Slack approvals for Claude Code](https://samuellawrentz.com/blog/claude-code-approvals-in-slack/): approve permission prompts from Slack with one hook
+- [clipssh](https://github.com/samuellawrentz/clipssh): send clipboard screenshots to remote SSH hosts
+- [jira-commit-helper](https://marketplace.visualstudio.com/items?itemName=samuellawrentz.jira-commit-helper) · [rc-json-editor](https://www.npmjs.com/package/rc-json-editor) · [react-highlight-textbox](https://www.npmjs.com/package/react-highlight-textbox)
 
-## My Recent blog posts
+**`git log --oneline career`**
+```
+2026  Promoted to engineering manager   (HEAD)
+2025  SDE-3, led an AI-first app overhaul
+2024  Senior / lead engineer
+2023  SDE-2 at Plivo
+2022  Went deep on React
+2021  SDE-1 at Contacto
+2019  Frontend developer at Plivo
+2017  Burning Glass, C/C++ intern -> SDE   (init)
+```
+
+📫 [samuellawrentz.com](https://samuellawrentz.com) · I write about developer tooling, agents, terminals and the messy human side of building software.
+
+## My recent blog posts
 <!-- BLOG-POST-LIST:START -->
 - [My lazygit Config - Branch Menus, Ticket Commits and a Dinosaur](https://samuellawrentz.com/blog/lazygit-config-custom-commands/)
 - [kron - I Got Tired of Cron Not Telling Me Anything](https://samuellawrentz.com/blog/kron-cron-that-tells-you-what-happened/)
@@ -42,9 +62,20 @@ Worked on various web projects. Projects which had animations and a smooth user 
 - [Three Years of tmux, One Commit to Leave - Moving to Herdr](https://samuellawrentz.com/blog/tmux-to-herdr/)
 <!-- BLOG-POST-LIST:END -->
 
-## My coding activity for the past 30 days
-<a href="https://wakatime.com"><img height="400px" width="100%" src="https://wakatime.com/share/@c2883fa9-c937-4e8e-8956-e5b47d6dbf96/f22c94eb-56ce-447f-948d-8b894635d213.png" /></a>
+## Looking for inspiration?
+
+```
+ ╔══════════════════════════════════════════════════════╗
+ ║   ★  Refer other cool profile & portfolio repos  ★   ║
+ ║      steal ideas, give stars, build your own  ↓      ║
+ ╚══════════════════════════════════════════════════════╝
+```
+
+- ⭐ [awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) — curated list of standout profile READMEs
+- 🎨 [creative-profile-readme](https://github.com/coderjojo/creative-profile-readme) — creative takes on the profile README
+- 🧰 [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) — the stats cards used above
+- 🌐 [My portfolio](https://samuellawrentz.com) — built from scratch, come say hi
+
 <!---
-samuellawerentz/samuellawerentz is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
+samuellawrentz/samuellawrentz is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 --->
