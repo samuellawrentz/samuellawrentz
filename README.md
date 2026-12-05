@@ -1,10 +1,10 @@
 # [Samuel Lawrentz](https://samuellawrentz.com)
 ![Profile views](https://komarev.com/ghpvc/?username=samuellawrentz&color=ff6188&style=flat-square)
 
-<p>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=samuellawrentz&hide=contribs,stars&theme=radical&show_icons=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samuellawrentz&theme=radical&layout=compact" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samuellawrentz/samuellawrentz/output/snake-dark.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/samuellawrentz/samuellawrentz/output/snake.svg" />
+</picture>
 
 
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
@@ -73,7 +73,7 @@ I lead the Plivo CX team, where we ship **voice AI: speech-to-text, text-to-spee
 
 - ⭐ [awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) — curated list of standout profile READMEs
 - 🎨 [creative-profile-readme](https://github.com/coderjojo/creative-profile-readme) — creative takes on the profile README
-- 🧰 [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) — the stats cards used above
+- 🐍 [snk](https://github.com/Platane/snk) — generates the contribution snake above
 - 🌐 [My portfolio](https://samuellawrentz.com) — built from scratch, come say hi
 
 <!---
