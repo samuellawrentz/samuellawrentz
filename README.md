@@ -14,23 +14,44 @@
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
+![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
 
 # About me
 
-- 👋 Hi, I’m @samuellawrentz
-- 🔧 UI Engineer who is in love with JS, TS and CSS 🔧🔧
-- 💻 Frontend Engineer at Plivo
-- 🥇 Do check out [my portfolio](https://samuellawrentz.com)
-- 📄 I write about JS, TS, React, CSS and other awesome web-related stuff
-- 💞️ I’m looking to collaborate on interesting projects
-- 📫 Reach me at @samuellawrentz or google my name - samuellawrentz
+**Engineering Manager, Plivo CX · 9+ years shipping**
 
-A hard-working, self-motivated, well-trained developer with approximately 5 years of front-end development experience. Skilled in ReactJS, Redux, Saga, VueJS, React Query, Typescript, JQuery, CSS, SCSS, HTML5, Web3, Storybook, and many more. I have created 10+ Javascript plugins, 2 component libraries, an API, and a personal website. Love to follow Agile methodologies like Scrum and Kanban. Interested in designing elegant UIs having simple UX. I love to code and create the web. 
+> A lean team that ships like a big one.
 
-Worked on various web projects. Projects which had animations and a smooth user interface. I was able to deliver and achieve the designs and the technical and functional requirements that were handed to me on time. I would like to lead a team that uses cutting-edge front-end technologies.
+I lead the Plivo CX team, where we ship **voice AI: speech-to-text, text-to-speech and speech-to-speech (S2S)**. I own the infra with DevOps, clear whatever is blocking the team, and build the tools that let our agents ship faster. Every sprint should beat the last one.
 
-❤️❤️❤️
+**What I run**
+- 👥 **team/cx**: a lean team. My job is to remove whatever slows it down, fast.
+- 🎙️ **voice-ai**: new architectures for TTS, STT and S2S models on Plivo CX.
+- 🏗️ **infra**: I own the infra piece and pair with DevOps on it.
+- 🤖 **agent-tooling**: skills, hooks and CLIs that make coding agents ship faster.
+- 🚰 **bottlenecks**: find the queue, delete the queue. Then find the next one.
 
+**Things I've built**
+- [kron](https://krontab.xyz/): cron that tells you what happened (output capture, run history, failures)
+- [hmx](https://samuellawrentz.com/blog/hmx-terminal-mind-maps/): terminal mind maps in plain text, a Go port of h-m-m
+- [taskwarrior-tui fork](https://samuellawrentz.com/blog/taskwarrior-tui-fork-linear-style/): forked until it felt like Linear
+- [Slack approvals for Claude Code](https://samuellawrentz.com/blog/claude-code-approvals-in-slack/): approve permission prompts from Slack with one hook
+- [clipssh](https://github.com/samuellawrentz/clipssh): send clipboard screenshots to remote SSH hosts
+- [jira-commit-helper](https://marketplace.visualstudio.com/items?itemName=samuellawrentz.jira-commit-helper) · [rc-json-editor](https://www.npmjs.com/package/rc-json-editor) · [react-highlight-textbox](https://www.npmjs.com/package/react-highlight-textbox)
+
+**`git log --oneline career`**
+```
+2026  Promoted to engineering manager   (HEAD)
+2025  SDE-3, led an AI-first app overhaul
+2024  Senior / lead engineer
+2023  SDE-2 at Plivo
+2022  Went deep on React
+2021  SDE-1 at Contacto
+2019  Frontend developer at Plivo
+2017  Burning Glass, C/C++ intern -> SDE   (init)
+```
+
+📫 [samuellawrentz.com](https://samuellawrentz.com) · I write about developer tooling, agents, terminals and the messy human side of building software.
 
 ## My recent blog posts
 <!-- BLOG-POST-LIST:START -->
