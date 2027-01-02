@@ -55,11 +55,11 @@ I lead the Plivo CX team, where we ship **voice AI: speech-to-text, text-to-spee
 
 ## My recent blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Rewriting kron in Blood, and How I Work With My Agents](https://samuellawrentz.com/blog/kron-rewritten-in-blood/)
 - [My lazygit Config - Branch Menus, Ticket Commits and a Dinosaur](https://samuellawrentz.com/blog/lazygit-config-custom-commands/)
 - [kron - I Got Tired of Cron Not Telling Me Anything](https://samuellawrentz.com/blog/kron-cron-that-tells-you-what-happened/)
 - [I Forked taskwarrior-tui Until It Felt Like Linear](https://samuellawrentz.com/blog/taskwarrior-tui-fork-linear-style/)
 - [How I Wired Claude Code Into Neovim &lpar;It&#39;s Smaller Than You Think&rpar;](https://samuellawrentz.com/blog/neovim-with-claude-code/)
-- [Three Years of tmux, One Commit to Leave - Moving to Herdr](https://samuellawrentz.com/blog/tmux-to-herdr/)
 <!-- BLOG-POST-LIST:END -->
 
 ## Looking for inspiration?
